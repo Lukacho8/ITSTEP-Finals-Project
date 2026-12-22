@@ -23,7 +23,10 @@ getProducts().then((products) => {
     const rating = document.createElement("p");
     rating.textContent = `rating: ${product.rating.toFixed(1)}`;
 
-    card.append(img, title, brand, price, rating);
+    const btn = document.createElement("button");
+    btn.textContent = "See More";
+
+    card.append(img, title, brand, price, rating, btn);
     container.append(card);
   });
 });
